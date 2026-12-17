@@ -1,0 +1,9 @@
+PySide6-Essentials
+opencv-python-headless
+numpy
+scikit-image
+shapely
+ezdxf
+numba
+scipy
+rembg[cpu]
